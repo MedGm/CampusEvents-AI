@@ -470,7 +470,13 @@ This project is for educational purposes. See `LICENSE` for details.
 
 ---
 
-## Author
+## 👥 Auteurs
 
-Developed as a mini-project for **React Native with AI Integration**.
+Projet universitaire réalisé par :
+- **EL GORRIM Mohamed**
+- **KCHIBAL Ismail**
+
+*Encadré par Pr. ZILI Hassan (Université Abdelmalek Essaâdi).*
+
+---
 
